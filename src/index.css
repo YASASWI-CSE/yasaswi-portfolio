@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cabinet Grotesk", system-ui, sans-serif;
+  --font-body: "Satoshi", system-ui, sans-serif;
+  --color-canvas: oklch(0.97 0.012 85);
+  --color-ink: oklch(0.17 0.03 265);
+  --color-accent: oklch(0.62 0.19 38);
+}
+
+html,
+body {
+  @apply bg-(--color-canvas) text-(--color-ink) font-body antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+.rule{border-top:1.5px solid var(--color-ink)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marq{animation:marq 28s linear infinite}
+@media (prefers-reduced-motion:reduce){.marq{animation:none}}

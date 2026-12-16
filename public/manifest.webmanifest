@@ -1,0 +1,10 @@
+{
+  "name": "Maddi Yasaswi",
+  "short_name": "Maddi Yasaswi",
+  "description": "Developer portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ee",
+  "theme_color": "#f8f5ee",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

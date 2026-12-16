@@ -1,0 +1,30 @@
+node_modules
+dist
+dist-ssr
+.vite
+*.local
+.env
+.env.local
+.env.*.local
+.env*
+.DS_Store
+*.tsbuildinfo
+# web-builder verification + launch state
+.verify/
+.web-builder/
+.vercel/
+build/
+coverage/
+# server runtime
+server/data.db
+server/data.db-*
+server/seed.json
+__pycache__/
+.venv/
+venv/
+# Local credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
