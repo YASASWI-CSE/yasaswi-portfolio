@@ -5,7 +5,7 @@ import { ArrowUpRight, Mail, Phone, MapPin, Github, Linkedin } from "lucide-reac
 
 const EMAIL = "yasaswimaddi@gmail.com";
 const projects = [
-  { n: "01", title: "Banking Management System", status: "In progress", stack: ["React.js", "Java", "Spring Boot", "MySQL"],
+  { n: "01", title: "Banking Management System", status: "Built", stack: ["React.js", "Java", "Spring Boot", "MySQL"],
     points: ["Full-stack banking app: React.js frontend on Spring Boot services.", "RESTful APIs powering banking operations between frontend and backend.", "MySQL for structured storage of banking information.", "Application architecture, database connectivity and integration."] },
   { n: "02", title: "Campus Event Management Portal", status: "Built", stack: ["React.js", "Java", "Spring Boot", "MySQL"],
     points: ["Separate student and administrator experiences.", "REST APIs for events, student registrations and participant data.", "MySQL holding event details, student info and registration records.", "Authentication and event management wired through React.js."] },
