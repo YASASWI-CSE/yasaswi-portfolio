@@ -9,7 +9,7 @@ Computer Science & Engineering student building practical software, web applicat
 
 ## About Me
 
-I'm a CSE student focused on turning ideas into clean, reliable applications. I enjoy working across full-stack development, problem-solving, and system design.
+I'm a CSE student focused on turning ideas into clean, reliable applications. I enjoy working across full-stack development, problem-solving, and system design
 
 ## Tech Stack
 
